@@ -190,16 +190,16 @@ Small-angle scattering probes sizes of ~1–100 nm. A simple plot of the low-ang
 *Why:* In the low-Q Guinier region, ln I(Q) vs Q² is roughly linear; its slope gives the radius of gyration R_g, a model-independent measure of overall particle size.
 
 ### Q5.2
-At the other end of the scattering curve, the high-Q behaviour reports on the *interfaces* between phases.
+Small-angle scattering looks at structures much larger than the X-ray wavelength.
 
-**The Porod region/exponent (high-Q) is used to characterise:**
+**Why is the scattering from nanometre-sized structures (≈1–100 nm) recorded at small angles?**
 
-- A. The atomic number of the scatterers
-- B. The sharpness and area of interfaces (surface-to-volume ratio) **(correct)**
-- C. The beam energy
-- D. The sample temperature
+- A. Because X-rays are absorbed more strongly at large angles
+- B. Because Q and real-space size are inversely related (d ≈ 2π/Q), so large structures scatter at small Q **(correct)**
+- C. Because the detector is too small to cover large angles
+- D. Because Bragg peaks from the crystal lattice appear only at small angles
 
-*Why:* At high Q the intensity follows a power law. Sharp smooth interfaces give I(Q) ∝ Q⁻⁴; deviations reveal rough/fractal surfaces — i.e. information about boundary sharpness and surface area.
+*Why:* Scattering is a Fourier transform, so large real-space lengths appear at small Q (≈ small 2θ). A 10 nm feature scatters at Q ≈ 0.06 Å⁻¹, below 1° in 2θ for Cu Kα, whereas atomic distances (~1–3 Å) appear at wide angles (WAXS/diffraction).
 
 ### Q5.3
 SANS has a unique trick that SAXS does not: you can change what the experiment "sees" without changing the sample's chemistry at all.
